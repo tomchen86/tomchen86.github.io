@@ -47,10 +47,11 @@ h1 {
 
 .name {
   color: #2457d6;
+  white-space: nowrap;
 }
 
 .description {
-  max-width: 32rem;
+  max-width: 40rem;
   margin: 32px 0;
   color: #526078;
   font-size: 1.125rem;
@@ -58,24 +59,29 @@ h1 {
   overflow-wrap: anywhere;
 }
 
-.profile-link {
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+
+.links a {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
   min-height: 44px;
   color: #2457d6;
-  font-size: 1rem;
   font-weight: 600;
+  text-decoration: underline;
   text-underline-offset: 6px;
 }
 
-.profile-link:hover {
+.links a:hover {
   color: #173b94;
 }
 
-.profile-link:focus-visible {
+.links a:focus-visible {
   outline: 3px solid #2457d6;
-  outline-offset: 6px;
+  outline-offset: 2px;
 }
 
 .projects {
@@ -102,10 +108,24 @@ h1 {
 }
 
 .project-card p {
+  max-width: 44rem;
   margin: 0;
   color: #526078;
   font-size: 1rem;
   line-height: 1.75;
+}
+
+.project-card .tech {
+  margin-top: 8px;
+  font-size: 0.875rem;
+}
+
+.project-card .links {
+  margin-top: 4px;
+}
+
+.earlier .project-card {
+  border-left: 1px solid #d5dce6;
 }
 
 ::selection {
