@@ -43,7 +43,8 @@ const earlierProjects: Project[] = [
   },
   {
     title: "3D Maze",
-    description: "A two-player 3D maze game with a map editor, built in a team of two.",
+    description:
+      "A 3D maze game built in a team of two, which placed second among the course projects. It has first-person and third-person views, multi-floor mazes, two-player matches over TCP sockets, and a map editor that rejects mazes with no solution. The finished version is lost, so the repository holds an earlier development version and the full report.",
     tech: "Java, JavaFX, 2022",
     links: [{ label: "GitHub", href: "https://github.com/tomchen86/java-3d-maze" }],
   },
