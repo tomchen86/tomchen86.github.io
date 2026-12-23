@@ -22,7 +22,7 @@ export default function Home() {
 
   return (
     <main>
-      <header className="site-header">hantom.org</header>
+      <header className="site-header">tomchen.dev</header>
 
       <section className="intro" aria-labelledby="intro-title">
         <p className="eyebrow">Studying at the University of Melbourne</p>

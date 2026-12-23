@@ -1,7 +1,7 @@
-# hantom.org — 邊做邊學 Next.js
+# tomchen.dev — 邊做邊學 Next.js
 
 這是新的學習版本，使用 Next.js App Router、React 和 TypeScript。
-網站：[hantom.org](https://hantom.org/)。推送到 `main` 後，由 GitHub Actions 自動建置並發布到 GitHub Pages。
+網站：[tomchen.dev](https://tomchen.dev/)。推送到 `main` 後，由 GitHub Actions 自動建置並發布到 GitHub Pages。
 舊版 React 原始碼保留在 [Git 歷史](https://github.com/tomchen86/tomchen86.github.io/tree/6f157e5cec22ae3b16317126d3e6a91e842c6531)，舊網站發布內容保留在 `gh-pages`。
 
 ## 啟動
@@ -70,7 +70,7 @@ git push
 
 GitHub Actions 會使用 `.nvmrc` 指定的 Node.js 版本，執行 `npm ci` 安裝鎖定版本的套件，再執行 `npm run build`，最後把 `out/` 上傳並部署到 GitHub Pages。
 
-可在 [Actions](https://github.com/tomchen86/tomchen86.github.io/actions/workflows/deploy.yml) 查看部署進度或手動重新部署。GitHub Pages 的發布來源設為 GitHub Actions，自訂網域為 `hantom.org`，HTTPS 已啟用。`public/CNAME` 也保留相同網域。
+可在 [Actions](https://github.com/tomchen86/tomchen86.github.io/actions/workflows/deploy.yml) 查看部署進度或手動重新部署。GitHub Pages 的發布來源設為 GitHub Actions，自訂網域為 `tomchen.dev`，HTTPS 已啟用。`public/CNAME` 也保留相同網域。
 
 本機儲存檔案只更新本機預覽；推送到 `main` 才會更新線上網站。
 
